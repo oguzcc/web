@@ -43,7 +43,7 @@
             <span aria-current="page">Gizlilik Politikası</span>
           </nav>
           <h1>Gizlilik Politikası</h1>
-          <p class="doc-meta">Son Güncelleme: Ekim 2026</p>
+          <p class="doc-meta">Son Güncelleme: 22 Aralık 2026</p>
         </header>
         <div class="prose">
 <section>
@@ -73,6 +73,14 @@
 <li>Mücevher bakiyesi ile kazandığınız ve harcadığınız mücevherler</li>
 <li>Diğer oyunculara gönderdiğiniz tepkiler ve selamlar</li>
 </ul>
+<h3>Uygulama İçi Sohbet, Özel Mesajlaşma (DM) ve Moderasyon Verileri</h3>
+<p>1.7.4 sürümünden itibaren Letoria, oyuncular arasında isteğe bağlı uygulama içi sohbet, özel mesajlaşma (DM) ve tur davetleri sunar. Bu özellikleri kullandığınızda şu veriler işlenir:</p>
+<ul>
+<li>Mesaj içerikleri, zaman damgaları, okunma durumu ve sohbet katılımcıları</li>
+<li>Mesaj yazarken Firebase Realtime Database üzerinde geçici olarak tutulan yazıyor göstergeleri</li>
+<li>Sohbet gizlilik ayarlarınız ve engellediğiniz kullanıcıların listesi</li>
+<li>Gönderdiğiniz veya hakkınızda oluşturulan bildirimler/şikayetler (bildirilen kullanıcı tanımlayıcısı, bildirim nedeni, isteğe bağlı açıklamalar ve moderasyon incelemesi için ilgili mesaj/sohbet bağlamı)</li>
+</ul>
 <h3>Satın Alma Bilgileri</h3>
 <p>Uygulama isteğe bağlı uygulama içi satın almalar sunar: mücevher paketleri ve Letoria Pro aboneliği. Ödemeler Apple (App Store) veya Google (Google Play) tarafından işlenir. <strong>Kart veya fatura bilgilerinizi hiçbir zaman almayız.</strong> Her satın alma için biz ve satın alma hizmet sağlayıcımız RevenueCat şunları alırız:</p>
 <ul>
@@ -93,7 +101,7 @@
 </section>
 <section>
 <h2>Diğer Oyuncuların Görebildikleri</h2>
-<p>Görünen adınız, profil fotoğrafınız veya emoji avatarınız, seviyeniz, puanlarınız, sıralamadaki yeriniz, tur sonuçlarınız ve gönderdiğiniz tepkiler diğer oyuncular tarafından görülebilir. E-posta adresiniz hiçbir zaman gösterilmez. Gerçek adınızın veya fotoğrafınızın görünmesini istemiyorsanız görünen adınızı değiştirip bir emoji avatar seçebilirsiniz.</p>
+<p>Görünen adınız, profil fotoğrafınız veya emoji avatarınız, seviyeniz, puanlarınız, sıralamadaki yeriniz, tur sonuçlarınız ve gönderdiğiniz tepkiler diğer oyuncular tarafından görülebilir. E-posta adresiniz hiçbir zaman gösterilmez. Özel mesajlar yalnızca ilgili sohbetin katılımcıları tarafından ve bir bildirim/şikayet durumunda güvenlik incelemesi amacıyla yetkili moderatörler tarafından görülebilir. Gerçek adınızın veya fotoğrafınızın görünmesini istemiyorsanız görünen adınızı değiştirip bir emoji avatar seçebilirsiniz.</p>
 </section>
 <section>
 <h2>Bilgilerinizi Nasıl Kullanıyoruz</h2>
@@ -101,6 +109,7 @@
 <li>Hesabınızı veya misafir oturumunuzu oluşturmak ve yönetmek</li>
 <li>İlerlemenizi kaydetmek ve cihazlarınız arasında eşitlemek</li>
 <li>Canlı turları, sıralamaları ve liderlik tablolarını yürütmek</li>
+<li>Uygulama içi sohbet, özel mesajlaşma (DM), engelleme ve bildirme özelliklerini sunmak ve topluluk güvenliğini korumak ile Kullanım Koşulları'nı uygulamak için moderasyon bildirimlerini incelemek</li>
 <li>Satın aldığınız mücevherleri ve Letoria Pro özelliklerini sağlamak, satın almaları doğrulamak, dolandırıcılığı ve mükerrer yüklemeyi önlemek ve iadeleri işlemek</li>
 <li>İzin verdiğiniz hatırlatmaları göndermek (cihazınızda planlanır)</li>
 <li>Yeni bir sürüm gerektiğinde güncelleme uyarısı göstermek</li>
@@ -139,18 +148,19 @@
 <li><strong>Hesap ve ilerleme:</strong> hesabınız kullanımda olduğu sürece saklanır ve hesabınızı sildiğinizde silinir.</li>
 <li><strong>Turlar ve sıralamalar:</strong> tur puanları 30 gün, günlük sıralamalar 35 gün, haftalık sıralamalar 70 gün ve aylık sıralamalar 13 ay sonra kaldırılır.</li>
 <li><strong>Etkin olmayan misafirler:</strong> bir misafir oturumu 30 gün boyunca kullanılmazsa ve hiçbir ilerlemesi yoksa (seçilmiş ad veya avatar, puan, seri, abonelik ya da ek mücevher yoksa) verileri silinir.</li>
+<li><strong>Mesajlar ve moderasyon kayıtları:</strong> özel mesajlar katılımcılar için sohbetlerin devam etmesi amacıyla Firebase Cloud Firestore üzerinde saklanır (bir sohbeti gizlemek yalnızca kendi görünümünüzden kaldırır). Yazıyor göstergeleri geçicidir ve yazmayı bıraktığınızda otomatik olarak kaldırılır. Kullanıcı bildirimleri ve ilgili moderasyon kayıtları kötüye kullanımı incelemek, Kullanım Koşulları'nı uygulamak ve yasal yükümlülüklere uymak için gerektiği süre boyunca saklanabilir.</li>
 <li><strong>Satın alma kayıtları:</strong> mükerrer yüklemeyi ve dolandırıcılığı önlemek, iadeleri işlemek ve muhasebe ile yasal yükümlülükleri yerine getirmek için hesap silindikten sonra da, yalnızca eski anonim kullanıcı tanımlayıcısıyla ilişkili olarak saklanır. RevenueCat kendi kayıtlarını kendi gizlilik politikası kapsamında saklar.</li>
 </ul>
 </section>
 <section>
 <h2>Haklarınız ve Seçenekleriniz</h2>
 <p><strong>Hesabınızı silme:</strong> Uygulamada Ayarlar &gt; Hesabı Sil yolunu izleyin. Bu işlem profilinizi, puanlarınızı, sıralamalarınızı, ilerlemenizi, başarımlarınızı, serinizi ve mücevher bakiyenizi kalıcı olarak siler. <a href="delete-account-tr.html">E-postayla silme talebinde</a> de bulunabilirsiniz. Hesabınızı silmek Letoria Pro aboneliğinizi iptal etmez; aboneliği App Store veya Google Play hesap ayarlarınızdan iptal edin.</p>
-<p><strong>Başkalarının gördüklerini değiştirme:</strong> görünen adınızı ve avatarınızı Uygulamadan değiştirebilirsiniz.</p>
+<p><strong>Başkalarının gördüklerini ve kimin mesaj gönderebileceğini yönetme:</strong> görünen adınızı ve avatarınızı değiştirebilir, sohbet ayarlarınızı yönetebilir, diğer oyuncuları engelleyebilir veya engeli kaldırabilir ve uygunsuz mesaj ya da hesapları doğrudan Uygulama içinden bildirebilirsiniz.</p>
 <p><strong>Erişim ve düzeltme:</strong> yaşadığınız yere bağlı olarak (örneğin KVKK veya GDPR kapsamında) verilerinize erişme, düzeltme, silme veya dışa aktarma ve işlenmesine itiraz etme hakkına sahip olabilirsiniz. Talepte bulunmak için bize e-posta gönderin.</p>
 </section>
 <section>
 <h2>Çocukların Gizliliği</h2>
-<p>Uygulama her yaştan oyuncu için uygundur. Ebeveyn izni olmadan 13 yaşın (veya ülkenizdeki asgari yaşın) altındaki çocuklardan bilerek kişisel bilgi toplamıyoruz. Çocuklar misafir olarak oynamalı ve yalnızca bir ebeveynin veya vasinin izniyle satın alma yapmalıdır; ebeveynler satın almaları App Store veya Google Play'in ebeveyn denetimleriyle kontrol edebilir. Bir çocuğun bize kişisel bilgi verdiğini düşünüyorsanız bizimle iletişime geçin, bu bilgileri sileriz.</p>
+<p>Letoria, 13 yaş ve üzeri kullanıcılar için tasarlanmıştır ve 13 yaşın altındaki çocuklara yönelik değildir. 13 yaşın altındaki (veya ülkenizdeki yasalarca belirlenen asgari yaşın altındaki) çocuklardan bilerek kişisel bilgi toplamıyoruz. 13 yaşın altındaki bir çocuktan kişisel bilgi topladığımızı fark edersek, bu bilgileri derhal silmek ve gerekiyorsa ilgili hesabı kapatmak için gerekli adımları atarız. Bir ebeveyn veya vasiyseniz ve çocuğunuzun bize kişisel bilgi verdiğini düşünüyorsanız lütfen <a href="mailto:oguzcc@icloud.com">oguzcc@icloud.com</a> adresinden bizimle iletişime geçin.</p>
 </section>
 <section>
 <h2>Uluslararası Veri Aktarımları</h2>

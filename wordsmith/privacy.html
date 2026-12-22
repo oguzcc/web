@@ -43,7 +43,7 @@
             <span aria-current="page">Privacy Policy</span>
           </nav>
           <h1>Privacy Policy</h1>
-          <p class="doc-meta">Last Updated: October 2026</p>
+          <p class="doc-meta">Last Updated: December 22, 2026</p>
         </header>
         <div class="prose">
 <section>
@@ -73,6 +73,14 @@
 <li>Gem balance, and the gems you earn and spend</li>
 <li>Reactions and salutes you send to other players</li>
 </ul>
+<h3>In-App Chat, Direct Messages, and Moderation Data</h3>
+<p>Starting with version 1.7.4, Letoria offers optional in-app chat, direct messaging (DM), and round nudges between players. When you use these features, we process:</p>
+<ul>
+<li>Messages, timestamps, read status, and conversation participants</li>
+<li>Temporary typing indicators stored in Firebase Realtime Database while you compose a message</li>
+<li>Your chat privacy settings and list of blocked users</li>
+<li>Reports you submit or that are submitted about you (including the reported user identifier, report reason, optional details, and referenced message/conversation context for moderation review)</li>
+</ul>
 <h3>Purchase Information</h3>
 <p>The App offers optional in-app purchases: gem packs and the Letoria Pro subscription. Payments are processed by Apple (App Store) or Google (Google Play). <strong>We never receive your payment card or billing details.</strong> For each purchase, we and our purchase provider RevenueCat receive:</p>
 <ul>
@@ -93,7 +101,7 @@
 </section>
 <section>
 <h2>What Other Players Can See</h2>
-<p>Your display name, profile photo or emoji avatar, level, scores, ranking positions, round results and the reactions you send are visible to other players. Your email address is never shown. If you do not want your real name or photo to appear, change your display name and choose an emoji avatar.</p>
+<p>Your display name, profile photo or emoji avatar, level, scores, ranking positions, round results and the reactions you send are visible to other players. Your email address is never shown. Direct messages are visible only to the participants in the conversation and, if reported, to authorized moderators for safety review. If you do not want your real name or photo to appear, change your display name and choose an emoji avatar.</p>
 </section>
 <section>
 <h2>How We Use Your Information</h2>
@@ -101,6 +109,7 @@
 <li>To create and manage your account or guest session</li>
 <li>To save your progress and sync it across your devices</li>
 <li>To run live rounds, rankings and leaderboards</li>
+<li>To provide in-app chat, direct messaging (DM), user blocking, and reporting features, and to review moderation reports to keep the community safe and enforce our Terms of Use</li>
 <li>To deliver the gems and Letoria Pro features you buy, verify purchases, prevent fraud and duplicate credits, and handle refunds</li>
 <li>To send the reminders you allow (scheduled on your device)</li>
 <li>To show update prompts when a new version is required</li>
@@ -139,18 +148,19 @@
 <li><strong>Account and progress:</strong> kept while your account is in use and deleted when you delete your account.</li>
 <li><strong>Rounds and rankings:</strong> round scores are removed after 30 days, daily rankings after 35 days, weekly rankings after 70 days and monthly rankings after 13 months.</li>
 <li><strong>Inactive guests:</strong> if a guest session is inactive for 30 days and has no progress (no chosen name or avatar, no score, streak, subscription or extra gems), its data is deleted.</li>
+<li><strong>Messages and moderation records:</strong> direct messages remain stored in Firebase Cloud Firestore so conversations persist for participants (hiding a conversation only hides it from your view). Typing indicators are ephemeral and removed automatically when you stop typing. User reports and related moderation records may be retained as needed to investigate abuse, enforce our Terms of Use, and comply with legal obligations.</li>
 <li><strong>Purchase records:</strong> kept after account deletion, linked only to the former anonymous user identifier, to prevent duplicate credits and fraud, to handle refunds and to meet accounting and legal obligations. RevenueCat keeps its own records under its privacy policy.</li>
 </ul>
 </section>
 <section>
 <h2>Your Rights and Choices</h2>
 <p><strong>Delete your account:</strong> in the App, go to Settings &gt; Delete Account. This permanently deletes your profile, scores, rankings, progress, achievements, streak and gem balance. You can also <a href="delete-account.html">request deletion by email</a>. Deleting your account does not cancel a Letoria Pro subscription; cancel it in your App Store or Google Play account settings.</p>
-<p><strong>Change what others see:</strong> you can change your display name and avatar in the App.</p>
+<p><strong>Change what others see and who can message you:</strong> you can change your display name and avatar, manage your chat settings, block or unblock other players, and report abusive messages or accounts directly in the App.</p>
 <p><strong>Access and correction:</strong> depending on where you live (for example under the GDPR or Turkey's KVKK), you may have the right to access, correct, delete or export your data and to object to its processing. Email us to make a request.</p>
 </section>
 <section>
 <h2>Children's Privacy</h2>
-<p>The App is suitable for players of all ages. We do not knowingly collect personal information from children under 13 (or the minimum age in your country) without parental consent. Children should play as a guest and make purchases only with a parent's or guardian's permission; parents can control purchases with the parental controls of the App Store or Google Play. If you believe a child has given us personal information, contact us and we will delete it.</p>
+<p>Letoria is intended for users aged 13 and older and is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13 (or the minimum age required by law in your country). If we learn that we have collected personal information from a child under 13, we will take prompt steps to delete that information and, if applicable, close the account. If you are a parent or guardian and believe your child has provided personal information to us, please contact us at <a href="mailto:oguzcc@icloud.com">oguzcc@icloud.com</a>.</p>
 </section>
 <section>
 <h2>International Data Transfers</h2>
